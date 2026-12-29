@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Stack
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1140-stone-game-ii](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/1140-stone-game-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Minimax
 |  |
 | ------- |
@@ -107,4 +110,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ansuman-Mahapatra/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
